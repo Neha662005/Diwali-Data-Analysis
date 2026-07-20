@@ -141,14 +141,15 @@ Diwali-Sales-Analysis
 │   └── DiwaliSalesAnalysis.ipynb
 │
 ├── Images
-│   ├── Top States.png
+│   ├── Age Group VS Average Amount.png
+│   ├── Averagae Amount by Product Category Group by Amount.png
+│   ├── Distribution and KDE Curve of Age.png
+│   ├── Distribution and KDE Curve of Amount.png
+│   ├── Distribution and KDE Curve of Order.png
+│   ├── Distribution of Gender across Product Category.png
 │   ├── Heatmap.png
-│   ├── Gender Distribution.png
-│   ├── Age Group.png
-│   └── Grouped Bar Chart.png
-│
-├── Report
-│   └── DiwaliSalesData.pdf
+│   ├── Marital Status Impact on Orders.png
+│   └── Total 5 States by Total Amount.png
 │
 └── README.md
 ```
